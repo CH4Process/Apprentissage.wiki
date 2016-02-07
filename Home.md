@@ -1,0 +1,2 @@
+Bienvenue dans notre wiki d'apprentissage
+Ce projet apprentissage est là pour permettre à l'équipe CH4process de découvrir et tester les fonctionnalités de git et github que ce soit en ligne et bien sûr en local sur son ordi, de faire des modifications sur des fichiers tests.
